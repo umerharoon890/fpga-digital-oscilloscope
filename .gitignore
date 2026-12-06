@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+db/
+incremental_db/
+*.qws
+*.wlf
+work/
+*.bak
+*.sof
+*.pof
+*.qdb
+quartus/Computer_System/
+quartus/VGA_Subsystem/
+output_files/
