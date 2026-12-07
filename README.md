@@ -1,8 +1,8 @@
 # FPGA digital oscilloscope
 
-A Verilog oscilloscope that keeps a short history of the input before a trigger fires. Its capture logic joins 320 samples before the trigger with 320 after it, so an edge appears in context on a 640 × 480 VGA display. The acquisition path carries four 12-bit inputs; a fifth **display trace** can show a calculation on two of them.
+For my digital system design project, I used Verilog to capture what happens immediately before and after a trigger. The capture logic joins 320 samples before the trigger with 320 after it, so an edge appears in context on a 640 × 480 VGA display. The acquisition path carries four 12-bit inputs; a fifth **display trace** can show a calculation on two of them.
 
-![VGA writer waveforms from the team’s ModelSim presentation](docs/media/modelsim-vga.png)
+![VGA writer waveforms from my ModelSim presentation](docs/media/modelsim-vga.png)
 
 [Browse the Quartus source](quartus/) · [Code walkthrough](docs/design.md) · [RTL and simulation gallery](docs/gallery.md) · [Watch the 9-second presentation excerpt](docs/media/presentation-excerpt.mp4)
 
@@ -29,6 +29,6 @@ The source archive includes generic board examples, but does not identify a matc
 
 ## Coursework
 
-Muhammad Umer Haroon and Muhammad Khizer Sheraz · Digital System Design (EE-421), NUST.
+Muhammad Umer Haroon · Digital System Design (EE-421), NUST.
 
-[Technical report](docs/coursework/report.pdf) · [Presentation](docs/coursework/presentation.pdf) · [Original proposal](docs/coursework/proposal.pdf)
+Portfolio editions: [Technical report](docs/coursework/report.pdf) · [Presentation](docs/coursework/presentation.pdf) · [Project proposal](docs/coursework/proposal.pdf)

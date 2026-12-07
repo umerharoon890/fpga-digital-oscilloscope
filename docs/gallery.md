@@ -2,7 +2,7 @@
 
 [Back to the project](../README.md)
 
-![System RTL view, extracted from the team presentation](media/system-rtl.png)
+![System RTL view, extracted from the project presentation](media/system-rtl.png)
 
 | Visual | Original project figure |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Third-party notices
 
-The course report identifies SillyScope (Cornell ECE 5760, Spring 2017) as the reference design. Its authors are Ian Thompson, Joseph Featherston and Judy Stephen. The upstream [README and copyright statement](https://github.com/judyls/sillyscope/blob/162a9b27cf7842de94587370d1faac972ed75e05/README.md) says “Copyright 2017 Cornell University” and identifies the code as MIT-licensed. The [LICENSE file in that revision](https://github.com/judyls/sillyscope/blob/162a9b27cf7842de94587370d1faac972ed75e05/LICENSE) reads:
+The course report identifies SillyScope (Cornell ECE 5760, Spring 2017) as the reference design. The upstream [README and copyright statement](https://github.com/judyls/sillyscope/blob/162a9b27cf7842de94587370d1faac972ed75e05/README.md) says “Copyright 2017 Cornell University” and identifies the code as MIT-licensed. The [LICENSE file in that revision](https://github.com/judyls/sillyscope/blob/162a9b27cf7842de94587370d1faac972ed75e05/LICENSE) reads:
 
 ```
 The MIT License (MIT)
@@ -26,4 +26,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-This reproduces the upstream notice. It is not a blanket license for the students’ reports, photographs, or third-party FPGA IP. Intel/Altera toolchain and library components retain their own applicable notices.
+This reproduces the upstream notice. It is not a blanket license for the coursework documents, photographs, or third-party FPGA IP. Intel/Altera toolchain and library components retain their own applicable notices.
